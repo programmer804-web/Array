@@ -27,6 +27,24 @@
 // console.log(age[3]);
 // console.log(age.at(4));
 
+// this is bad method
+// const arr1 = ['c++','js','php','SQL','C#']
+// const arr2 = ['Java','python','Dart','C']
+// arr1.push(arr2)
+// console.log(arr1[5][3]);
 
+// spreed Operator(...)
+// const arr1 = ['c++','js','php','SQL','C#']
+// const arr2 = ['Java','python','Dart','C']
 
+// const arr3 = [...arr1,...arr2]
+// console.log(arr3);
+
+// const new_arr = [1,2,3,4, [5,4,3],8,6,[4,5,[5,4,9]]]
+// const arr2 = new_arr.flat(Infinity)
+// console.log(arr2);
+
+// console.log(Array.isArray("Imran"));
+console.log(Array.from("Imran"));
+console.log(Array.from({name: 'imran'}));
 
